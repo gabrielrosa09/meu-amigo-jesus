@@ -1,0 +1,17 @@
+{
+  "name": "Meu Amigo Jesus",
+  "short_name": "Meu Amigo Jesus",
+  "description": "Seu companheiro de oração diário",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1c1f4c",
+  "theme_color": "#1c1f4c",
+  "icons": [
+    {
+      "src": "/cross.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
